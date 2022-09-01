@@ -13,3 +13,5 @@
 #### Empresas e emprego
 [Agente Imobiliário](https://github.com/TOP-Scripts/ROLEPLAY-SERVER/wiki/Agente-imobili%C3%A1rio)
 
+[Empresa de Vending](https://github.com/TOP-Scripts/ROLEPLAY-SERVER/wiki/Empresa-de-Vending)
+
